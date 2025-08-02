@@ -1,0 +1,4 @@
+name: customapple
+version: '1.0-SNAPSHOT'
+main: project.customapple.Customapple
+api-version: '1.20'
